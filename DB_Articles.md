@@ -39,7 +39,7 @@
 |shikikin|||敷金|
 |reikin|||礼金|
 |chikunensu|||築年数|
-|||||
+|syoyuken_type_id|||1.所有権 / 2.賃借権・地上権 / 3.定期借地権
 |||||
 |has_parking|||パーキング有無|
 |has_bath|||風呂有無|
