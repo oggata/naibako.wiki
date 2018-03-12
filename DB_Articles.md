@@ -4,7 +4,6 @@
 | ------------- |:-------------:| -----:| -----:|
 |id|Integer|||
 |title|String||表示名|
-|title_kana|String|||
 |building_name|String||建物名|
 |building_kana|String||建物名(カナ)|
 |room_number|String||部屋番号|
@@ -14,7 +13,7 @@
 |address|||住所|
 |map_latitude|||経度|
 |map_longitude|||緯度|
-|tel||||
+|tel|||電話番号|
 |official_url|||オフィシャルURL|
 |||||
 |marodi|||間取り(1DK)|
