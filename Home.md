@@ -3,11 +3,11 @@
 | field        | type           | key  | detail |
 | ------------- |:-------------:| -----:| -----:|
 |id|Integer|||
-|title|String|||
+|title|String||表示名|
 |title_kana|String|||
-|building_name|String|||
+|building_name|String||建物名|
 |building_kana|String|||
-|room_number|String|||
+|room_number|String||部屋番号|
 |||||
 |post_number|||郵便番号|
 |prefecture_id|||等道府県ID|
