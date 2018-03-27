@@ -6,6 +6,7 @@
 |title|String||表示名|
 |building_name|String||建物名|
 |building_kana|String||建物名(カナ)|
+|floor number|String||階数|
 |room_number|String||部屋番号|
 |||||
 |||||
