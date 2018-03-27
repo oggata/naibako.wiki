@@ -20,7 +20,7 @@
 |||||
 |||||
 |marodi_id|Integer||間取りID/1.1DK/2.2DK...|
-|area|String||広さ(30.00㎡)|
+|hirosa|String||広さ(30.00㎡)|
 |muki|String||向き(南向き)|
 |access|String||アクセス|
 |moyori1|String||最寄駅1|
